@@ -117,8 +117,8 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "negative",
-                    "id": "1749929e-9ed3-4221-b6e1-11e1b3d87004",
+                    "name": "Negative",
+                    "id": "0d3ecc20-faaa-42ea-a7ac-a35ceba07559",
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
@@ -150,8 +150,8 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "negative",
-                    "id": "f8c2720e-42c0-4897-a1af-f006c0939e09",
+                    "name": "Negative",
+                    "id": "d08d5cab-ee4c-4b76-84fb-a821114c1ebc",
                     "path": "<Gamepad>/leftTrigger",
                     "interactions": "",
                     "processors": "",
